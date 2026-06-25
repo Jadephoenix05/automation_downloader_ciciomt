@@ -1,0 +1,4 @@
+beautifulsoup4 @ file:///private/var/folders/sy/f16zz6x50xz3113nwtb9bvq00000gp/T/abs_bczxn9gqkq/croot/beautifulsoup4-split_1681493044307/work
+playwright==1.60.0
+PyDrive2==1.21.3
+requests==2.34.2

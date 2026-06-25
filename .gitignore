@@ -1,0 +1,14 @@
+# Google credentials
+client_secrets.json
+credentials.json
+state.json
+
+# Downloads
+temp_downloads/
+
+# Python
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
